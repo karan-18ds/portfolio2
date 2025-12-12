@@ -1,0 +1,137 @@
+/* spotify.css */
+
+.body{
+
+    background-color: #333446;
+}
+
+  .card {
+  width: 300px;       /* Fixed width */
+  max-width: 100%;    /* Responsive fallback */
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(18, 98, 129, 0.1);
+  background-color: #222;
+  color:whitesmoke;
+  margin: 1rem;
+  box-sizing: border-box;
+}
+
+
+
+.card:hover {
+  transform: scale(1.05) translateY(-6px);
+  box-shadow: 0 8px 24px rgba(30,215,96,0.25);
+  background: #1db954;
+  color: #232323;
+}
+
+
+.card img {
+  width: 100%;       /* Fill the card width */
+  height: 180px;     /* Fixed height for uniformity */
+  object-fit: cover; /* Crop images nicely */
+  border-radius: 12px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.search-bar {
+  width: 300px;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  color: aqua;
+  margin: 1.5rem 0;
+  font-size: 1rem;
+  
+  outline: none;
+  transition: border 0.2s;
+}
+
+.search-bar:focus {
+  border: 2px solid #1db954;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between; /* Space between links and icon */
+  align-items: center;
+  background: #181818;
+  padding: 1rem 2rem;
+}
+
+.navbar a {
+  position: relative;
+  color: #fff;
+  text-decoration: none;
+  margin: 0 1.2rem;
+  font-weight: 500;
+  padding-bottom: 4px;
+  transition: color 0.2s;
+}
+
+
+
+.navbar a::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #1db954;
+  transition: width 0.3s;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
+
+
+.bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Center cards horizontally */
+  gap: 1rem;               /* Space between cards */
+}
+
+
+.navbar a:hover {
+  color: #1db954;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+
+
+
+
+.navbar-icon .fa-music {
+  color: #1db954;
+  font-size: 2rem;
+  justify-content:flex-end;
+  text-align: right;
+  align-items:flex-end;
+  animation: pulse 1.5s infinite;
+}
+
+.navbar-icon p{
+
+    color: whitesmoke;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+audio::-webkit-media-controls-play-button {
+  transition: transform 0.2s;
+}
+
+audio:hover::-webkit-media-controls-play-button {
+  transform: scale(1.2);
+}
+
+
+

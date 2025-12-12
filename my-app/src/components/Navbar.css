@@ -1,0 +1,180 @@
+/* Navbar main layout */
+.navbar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #23252b;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  z-index: 1000;
+  padding: 0 48px;
+  height: 72px;
+  transition: all 0.3s ease;
+}
+
+.navbar-scrolled {
+  background: rgba(35, 37, 43, 0.98);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  height: 64px;
+  padding: 0 40px;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar-logo {
+  font-size: 2rem;
+  color: #b983ff;
+  margin-right: 6px;
+}
+
+.navbar-name {
+  font-size: 1.4rem;
+  font-family: 'Fira Mono', 'Consolas', monospace;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 36px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+   cursor: pointer;
+
+}
+
+.nav-link {
+  color: #b983ff;
+  font-family: 'Fira Mono', 'Consolas', monospace;
+  font-size: 1.1rem;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.nav-link:hover, .nav-link:focus {
+  background: #393a4c;
+  color: #fff;
+}
+
+.nav-link.active {
+  color: #b983ff;
+  position: relative;
+}
+
+.nav-link.active::after {
+  content: '→';
+  position: absolute;
+  right: -20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #b983ff;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.nav-link.active:hover {
+  background: #a06bff;
+  color: #23252b;
+}
+
+.navbar-lang {
+  color: #bdbdbd;
+  font-family: 'Fira Mono', 'Consolas', monospace;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.navbar-lang:hover {
+  background: #393a4c;
+  color: #fff;
+}
+
+.navbar-lang-container {
+  position: relative;
+}
+
+.lang-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #23252b;
+  border: 1px solid #393a4c;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+  min-width: 150px;
+  z-index: 1001;
+  margin-top: 4px;
+  overflow: hidden;
+}
+
+.lang-option {
+  padding: 12px 16px;
+  color: #bdbdbd;
+  font-family: 'Fira Mono', 'Consolas', monospace;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  border-bottom: 1px solid #393a4c;
+}
+
+.lang-option:last-child {
+  border-bottom: none;
+}
+
+.lang-option:hover {
+  background: #393a4c;
+  color: #fff;
+}
+
+.lang-option.active {
+  background: #b983ff;
+  color: #23252b;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 12px;
+    height: 60px;
+  }
+  .navbar-links {
+    gap: 18px;
+  }
+  .navbar-logo {
+    font-size: 1.4rem;
+  }
+  .navbar-name {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 8px 2px;
+    gap: 8px;
+  }
+  .navbar-links {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

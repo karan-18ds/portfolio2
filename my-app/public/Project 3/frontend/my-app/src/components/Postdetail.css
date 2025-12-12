@@ -1,0 +1,68 @@
+.post-detail-container {
+  max-width: 700px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  background: #2563eb;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.post {
+  background: #fff;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.post h3 {
+  margin: 0 0 5px;
+}
+
+.meta {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.content {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.comments {
+  margin-top: 20px;
+}
+
+.comment {
+  background: #f3f4f6;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.add-comment {
+  display: flex;
+  margin-top: 10px;
+}
+
+.add-comment input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-right: 8px;
+}
+
+.add-comment button {
+  padding: 10px 15px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}

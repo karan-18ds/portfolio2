@@ -1,0 +1,35 @@
+.modern-audio-player {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: #181818;
+  color: #fff;
+  border-radius: 1rem;
+  padding: 0.75rem 1rem;
+  margin-top: 0.5rem;
+  box-shadow: 0 4px 16px #0003;
+}
+
+.modern-audio-player .controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.modern-audio-player input[type="range"] {
+  accent-color: #1db954;
+  width: 90px;
+}
+
+.modern-audio-player button {
+  background: none;
+  border: none;
+  color: inherit;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: color 0.2s;
+  padding: 0 0.2rem;
+}
+.modern-audio-player button:hover {
+  color: #1db954;
+}

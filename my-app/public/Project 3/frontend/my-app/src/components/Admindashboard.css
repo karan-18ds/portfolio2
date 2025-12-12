@@ -1,0 +1,59 @@
+.admin-dashboard {
+  max-width: 900px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  background: #2563eb;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: #e5e7eb;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.tabs .active {
+  background: #2563eb;
+  color: white;
+}
+
+.tab-content {
+  margin-top: 20px;
+}
+
+.card-list {
+  display: grid;
+  gap: 12px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.card button {
+  margin-top: 8px;
+  padding: 6px 12px;
+  border: none;
+  background: #dc2626;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}

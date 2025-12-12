@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite + React</title>
+  </head>
+  <body>
+    
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+  const symbols = ["+", "-", "×", "÷", "π", "√", "Σ", "!"];
+
+  for (let i = 0; i < 18; i++) {
+    let span = document.createElement("span");
+    span.className = "math-symbol";
+    span.innerText = symbols[Math.floor(Math.random() * symbols.length)];
+
+    span.style.left = Math.random() * 100 + "vw";
+    span.style.animationDelay = Math.random() * 8 + "s";
+    span.style.fontSize = 30 + Math.random() * 25 + "px";
+
+    document.body.appendChild(span);
+  }
+</script>
+
+
+  </body>
+</html>
