@@ -34,7 +34,7 @@ const Intro = () => {
         </div>
         <div ref={imageRef} className={`intro-image-badge ${imageVisible ? 'animate-fade-in-right' : ''}`}>
           <div className="intro-image hover-lift">
-            <img src="/src/components/karan.jpeg" alt="intro" />
+            <img src="/karan.jpeg" alt="intro" /> 
           </div>
           <div className="intro-badge hover-glow">
             <span className="badge-dot animate-pulse"></span>
