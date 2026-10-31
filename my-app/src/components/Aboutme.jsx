@@ -53,6 +53,12 @@ const Aboutme = () => {
             <li>
               <span className="dot" aria-hidden="true" />
               <span>
+                MERN Stack Developer
+              </span>
+            </li>
+            <li>
+              <span className="dot" aria-hidden="true" />
+              <span>
                 Social Media Manager Intern At Lursell 
               </span>
             </li>
@@ -72,6 +78,12 @@ const Aboutme = () => {
               <span className="dot" aria-hidden="true" />
               <span>
                 Hack To Crack 2025 Certification — <a href="/public/hacktocrack.jpeg" target="_blank" rel="noreferrer">View credential</a>
+              </span>
+            </li>
+            <li>
+              <span className="dot" aria-hidden="true" />
+              <span>
+                MERN Stack Developer Certification — <a href="/public/MERN.jpeg" target="_blank" rel="noreferrer">View credential</a>
               </span>
             </li>
             <li>

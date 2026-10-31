@@ -96,10 +96,28 @@ const Projects = () => {
             title: "MathHub",
             description: "MathHub is a web application that provides a platform for students to learn and practice mathematics",
             technologies: "React JS  | Express JS | CSS | JS",
-            link: "",
+            link: "https://math-hub-two.vercel.app/",
             type: "web",
             isInternal: false,
             image: "/MathHub.png"
+        },
+        {
+            title: "Smart Expense Tracker",
+            description: "A full-stack web application designed specifically for students to track and manage their expenses.",
+            technologies: "React JS | Tailwind CSS | Node.js | MongoDB",
+            link: "https://smartexpensetrackernew.netlify.app/",
+            type: "web",
+            isInternal: false,
+            image: "/ExpenseTracker.png"
+        },
+        {
+            title: "Campus Market",
+            description: "A smart AI-powered college marketplace where students can buy and sell gadgets, books, notes, PYQs, and academic resources, with instant AI listing generation.",
+            technologies: "React JS | Node.js | MongoDB | OpenRouter API | Cloudinary",
+            link: "https://campus-marketplace-y39x.vercel.app/",
+            type: "ai",
+            isInternal: false,
+            image: "/CampusMarket.png"
         },
         
         
@@ -236,16 +254,6 @@ const Projects = () => {
                                 >
                                     <span>Live</span>
                                     <span>↗</span>
-                                </a>
-                                <a 
-                                    href={project.isInternal ? "#" : project.link} 
-                                    className="btn-cached" 
-                                    target="_blank" 
-                                    rel="noopener noreferrer"
-                                    onClick={(e) => e.stopPropagation()}
-                                >
-                                    <span>Code</span>
-                                    <span>→</span>
                                 </a>
                             </div>
                         </div>
