@@ -36,10 +36,10 @@ const Intro = () => {
           <div className="intro-image hover-lift">
             <img src="/karan.jpeg" alt="intro" /> 
           </div>
-          <div className="intro-badge hover-glow">
+          {/* <div className="intro-badge hover-glow">
             <span className="badge-dot animate-pulse"></span>
             Currently Focusing on <span className="badge-project">Python Development</span>
-          </div>
+          </div> */}
         </div>
             <div className="thoughts">
                <h2></h2>
