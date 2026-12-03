@@ -77,25 +77,25 @@ const Aboutme = () => {
             <li>
               <span className="dot" aria-hidden="true" />
               <span>
-                Hack To Crack 2025 Certification — <a href="/public/hacktocrack.jpeg" target="_blank" rel="noreferrer">View credential</a>
+                Hack To Crack 2025 Certification — <a href="/certificates/hacktocrack.jpeg" target="_blank" rel="noreferrer">View credential</a>
               </span>
             </li>
             <li>
               <span className="dot" aria-hidden="true" />
               <span>
-                MERN Stack Developer Certification — <a href="/public/MERN.jpeg" target="_blank" rel="noreferrer">View credential</a>
+                MERN Stack Developer Certification — <a href="/certificates/MERN.jpeg" target="_blank" rel="noreferrer">View credential</a>
               </span>
             </li>
             <li>
               <span className="dot" aria-hidden="true" />
               <span>
-                SMM Intern At Lursell — <a href="/public/Karan Mahapadi.png" target="_blank" rel="noreferrer">View credential</a>
+                SMM Intern At Lursell — <a href="/certificates/Karan Mahapadi.png" target="_blank" rel="noreferrer">View credential</a>
               </span>
             </li>
             <li>
               <span className="dot" aria-hidden="true" />
               <span>
-                Python Development— <a href="/public/PythonCompletion.pdf" target="_blank" rel="noreferrer">View credential</a>
+                Python Development— <a href="/certificates/PythonCompletion.pdf" target="_blank" rel="noreferrer">View credential</a>
               </span>
             </li>
           </ul>
