@@ -76,10 +76,10 @@ const Projects = () => {
             title: "Blog App",
             description: "Write and share your thoughts with the world",
             technologies: "React JS | Python | FastAPI | CSS | JS",
-            link: "/public/Project 3/frontend/my-app",
+            link: "https://animated-tanuki-033751.netlify.app/",
             type: "web",
             isInternal: false,
-            image: "/blog2.png"
+            image: "/blog.png"
         },
 
         {
