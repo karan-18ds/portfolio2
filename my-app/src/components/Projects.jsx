@@ -8,6 +8,49 @@ const Projects = () => {
     
     // Updated projects list with image support
     const [projectList, setProjectList] = useState([
+       
+        {
+            title: "Blog App",
+            description: "Write and share your thoughts with the world",
+            technologies: "React JS | Python | FastAPI | CSS | JS",
+            link: "https://animated-tanuki-033751.netlify.app/",
+            type: "web",
+            isInternal: false,
+            image: "/blog.png"
+        },
+       
+         {
+            title: "SnapTune",
+            description: "Music App",
+            technologies: "React JS | Firebase ",
+            link: "https://snaptune2005-18.web.app",
+            type: "music",
+            isInternal: false,
+            image: "/SnapTune.png"
+        },
+
+         {
+            title: "Smart Expense Tracker",
+            description: "A full-stack web application designed specifically for students to track and manage their expenses.",
+            technologies: "React JS | Tailwind CSS | Node.js | MongoDB",
+            link: "https://smartexpensetrackernew.netlify.app/",
+            type: "web",
+            isInternal: false,
+            image: "/ExpenseTracker.png"
+        },
+       
+       {
+            title: "Campus Market",
+            description: "A smart AI-powered college marketplace where students can buy and sell gadgets, books, notes, PYQs, and academic resources, with instant AI listing generation.",
+            technologies: "React JS | Node.js | MongoDB | OpenRouter API | Cloudinary",
+            link: "https://campus-marketplace-y39x.vercel.app/",
+            type: "ai",
+            isInternal: false,
+            image: "/CampusMarket.png"
+        },
+
+
+
         {
             title: "Weather App",
             description: "Real-time weather information for any city with beautiful UI and animations",
@@ -26,15 +69,7 @@ const Projects = () => {
             isInternal: true,
             image: "/Currency.png"
         },
-        {
-            title: "SnapTune",
-            description: "Music App",
-            technologies: "React JS | Firebase ",
-            link: "https://snaptune2005-18.web.app",
-            type: "music",
-            isInternal: false,
-            image: "/SnapTune.png"
-        },
+       
         // {
         //     title: "Online Book Store",
         //     description: "",
@@ -62,25 +97,7 @@ const Projects = () => {
         //     isInternal: false,
         //     image: null
         // },
-        {
-            title: "Hey Sara",
-            description: "",
-            technologies: "React | API | CSS | JS",
-            link: "https://karan-18ds.github.io/Heysara/",
-            type: "ai",
-            isInternal: false,
-            image: "/Sara.png"
-        },
-
-        {
-            title: "Blog App",
-            description: "Write and share your thoughts with the world",
-            technologies: "React JS | Python | FastAPI | CSS | JS",
-            link: "https://animated-tanuki-033751.netlify.app/",
-            type: "web",
-            isInternal: false,
-            image: "/blog.png"
-        },
+       
 
         {
             title: "Factorial Calculator",
@@ -101,24 +118,8 @@ const Projects = () => {
             isInternal: false,
             image: "/MathHub.png"
         },
-        {
-            title: "Smart Expense Tracker",
-            description: "A full-stack web application designed specifically for students to track and manage their expenses.",
-            technologies: "React JS | Tailwind CSS | Node.js | MongoDB",
-            link: "https://smartexpensetrackernew.netlify.app/",
-            type: "web",
-            isInternal: false,
-            image: "/ExpenseTracker.png"
-        },
-        {
-            title: "Campus Market",
-            description: "A smart AI-powered college marketplace where students can buy and sell gadgets, books, notes, PYQs, and academic resources, with instant AI listing generation.",
-            technologies: "React JS | Node.js | MongoDB | OpenRouter API | Cloudinary",
-            link: "https://campus-marketplace-y39x.vercel.app/",
-            type: "ai",
-            isInternal: false,
-            image: "/CampusMarket.png"
-        },
+       
+        
         
         
         
