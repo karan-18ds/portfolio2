@@ -33,15 +33,14 @@ const Contacts = () => {
 
         <div ref={rightRef} className={`contacts-right ${rightVisible ? 'animate-fade-in-right' : ''}`}>
           <div className="contact-card hover-lift">
-            <div className="card-title">Support me here</div>
+            <div className="card-title">Contact me here</div>
             <div className="card-value">8356039593</div>
           </div>
 
           <div className="contact-card hover-lift">
             <div className="card-title">Message me here</div>
             <div className="card-row">
-              <i className="fa-brands fa-discord" aria-hidden="true"></i>
-              <span></span>
+              
             </div>
             <div className="card-row">
               <i className="fa-regular fa-envelope" aria-hidden="true"></i>

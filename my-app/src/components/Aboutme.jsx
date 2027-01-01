@@ -1,11 +1,9 @@
 import React from 'react';
 import './Aboutme.css';
-import Galaxy from './Galaxy.jsx';
 import useScrollAnimation from '../hooks/useScrollAnimation';
 
 const Aboutme = () => {
   const [leftRef, leftVisible] = useScrollAnimation();
-  const [rightRef, rightVisible] = useScrollAnimation();
 
   return (
     <div id="aboutme" className="aboutme">
@@ -28,13 +26,6 @@ const Aboutme = () => {
             technologies and take on exciting challenges. Let's build something amazing
             together!
           </p>
-        </div>
-
-        <div ref={rightRef} className={`aboutme-right ${rightVisible ? 'animate-fade-in-right' : ''}`}>
-          <div className="dots dots-left animate-float" aria-hidden="true" />
-          <Galaxy className="aboutme-photo hover-lift" />
-          <div className="dots dots-right animate-float stagger-2" aria-hidden="true" />
-          <span className="photo-underline" aria-hidden="true" />
         </div>
       </div>
 

@@ -1,0 +1,58 @@
+.strip {
+  overflow: hidden;
+  width: 100%;
+  padding: 1rem 0;
+  background: transparent;
+  /* optional fade edges */
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 10%,
+    black 90%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 10%,
+    black 90%,
+    transparent
+  );
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: scroll 25s linear infinite;
+  will-change: transform;
+}
+
+.track span {
+  flex-shrink: 0;
+  padding: 0 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #e5e5e5;
+  white-space: nowrap;
+}
+
+/* Pause on hover — optional */
+.strip:hover .track {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-25%);
+  }
+}
+
+/* Accessibility: stop motion for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation: none;
+  }
+}
